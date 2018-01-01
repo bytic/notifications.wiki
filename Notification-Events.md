@@ -1,0 +1,1 @@
+An event is a action happening in the application that needs to sendin a notification
